@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wissen: Supabase RLS, Go-live-Checkliste, CRA | Redbleed</title>
+<meta name="description" content="Row Level Security prüfen, zwölf Handgriffe vor dem Go-live, Prüfauftrag und Cyber Resilience Act.">
+<link rel="canonical" href="https://www.redbleed.example/wissen/">
+<link rel="alternate" hreflang="de" href="https://www.redbleed.example/wissen/">
+<link rel="alternate" hreflang="en" href="https://www.redbleed.example/en/guides/">
+<link rel="alternate" hreflang="x-default" href="https://www.redbleed.example/en/guides/">
+<meta property="og:title" content="Wissen: Supabase RLS, Go-live-Checkliste, CRA | Redbleed">
+<meta property="og:description" content="Row Level Security prüfen, zwölf Handgriffe vor dem Go-live, Prüfauftrag und Cyber Resilience Act.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.redbleed.example/wissen/">
+<meta property="og:image" content="https://www.redbleed.example/assets/og-de.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d6063f">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="sr" href="#inhalt">Zum Inhalt</a>
+<header><div class="in">
+<a class="logo" href="/" aria-label="Redbleed, Startseite">Redbleed<svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M68 -2 74 10 70 17 82 23 79 30 92 42" fill="none" stroke="#d6063f" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></a>
+<a class="lang m" data-lang="en" href="/en/guides/" lang="en" hreflang="en" aria-label="English">EN</a>
+<button id="mb" aria-expanded="false" aria-controls="nav">Menü</button>
+<nav id="nav" aria-label="Hauptmenü"><a href="/agenturen/">Für Agenturen</a><a href="/saas/">Für SaaS</a><a href="/pruefung/">Prüfung</a><a href="/preise/">Preise</a><a href="/beispielbericht/">Beispielbericht</a><a href="/selbsttest/">Selbsttest</a><a class="lang" data-lang="en" href="/en/guides/" lang="en" hreflang="en" aria-label="English">EN</a><a class="btn" href="/anfrage/">Erstgespräch</a></nav>
+</div></header>
+<main id="inhalt" tabindex="-1" style="outline:0">
+<section class="page" data-p="wissen">
+<div class="band red" style="padding-bottom:48px"><div class="in"><h1>Lesen, prüfen, uns vielleicht nicht brauchen</h1></div></div>
+<div class="band"><div class="in">
+<article class="art"><h2>Der öffentliche Schlüssel ist nicht Ihr Problem</h2><div class="s"><p>Viele erschrecken, wenn sie im Quelltext ihrer App einen Supabase-Schlüssel finden. Steht dort „anon“ oder „publishable“, ist alles in Ordnung: Er darf dort stehen. Er ist die Klingel am Haus.</p><p>Gefährlich wird es, wenn hinter der Klingel keine Tür ist. Die Tür heißt Row Level Security: Regeln je Tabelle, die bestimmen, wer welche Zeile sieht. Ob sie fehlen, sagt Ihnen Ihre eigene Datenbank:</p><pre>-- Tabellen ganz ohne Zugriffsschutz
+select tablename from pg_tables
+where schemaname = 'public' and not rowsecurity;
+
+-- Regeln, die jeden durchwinken
+select tablename, policyname, cmd
+from pg_policies
+where qual = 'true' or with_check = 'true';</pre><p>Liefern beide Abfragen nichts, ist das ein gutes Zeichen, noch kein Freispruch. Eine Regel kann auch vorhanden und trotzdem falsch sein. Liefert eine etwas, gehen Sie jede Zeile durch: Die Speisekarte darf öffentlich sein, die Kundenliste nicht.</p></div></article>
+<article class="art"><h2>Zwölf Handgriffe vor dem Go-live</h2><ol>
+<li>Zweites Testkonto anlegen und versuchen, die Daten des ersten zu öffnen.</li><li>Abmelden, dann die Adresse einer geschützten Seite direkt aufrufen.</li><li>In der Adresse eine Nummer um eins ändern.</li><li>Im Quelltext der fertigen Seite nach „secret“, „service_role“ und „sk_“ suchen.</li><li>Jeden Schlüssel, der je im Git-Verlauf stand, austauschen.</li><li>Prüfen, ob der Server den Preis selbst berechnet.</li><li>Signatur eingehender Zahlungsmeldungen prüfen lassen.</li><li>Admin-Rechte in der Datenbank vergeben, nie im Browser.</li><li>Anmeldung, Passwort-Reset und KI-Anfragen in der Menge begrenzen.</li><li>Datei-Uploads auf Typ, Größe und Sichtbarkeit prüfen.</li><li>Eine Sicherung einspielen. Eine ungetestete Sicherung ist ein Wunsch.</li><li>Alte Testumgebungen abschalten.</li></ol></article>
+<article class="art"><h2>Was in einem Prüfauftrag stehen muss</h2><div class="s"><p>Lassen Sie niemanden an Ihr System, der diese Punkte nicht von sich aus anspricht. Uns eingeschlossen.</p><ul class="s"><li><b>Was genau geprüft wird:</b> Adressen, Schnittstellen, Konten, Version. Auch, was tabu ist.</li><li><b>Wer es erlaubt:</b> der Betreiber, und falls nötig der Hoster.</li><li><b>Wann:</b> Zeitraum, und Zeitfenster für das Live-System.</li><li><b>Womit:</b> erlaubte Methoden und wann abgebrochen wird.</li><li><b>Was mit Funden passiert:</b> Meldeweg, Verschlüsselung, Löschfrist.</li><li><b>Wer haftet:</b> Grenzen und Versicherung.</li></ul></div></article>
+<article class="art"><h2>Cyber Resilience Act: Betrifft er Ihre App?</h2><div class="s"><p>Reine SaaS-Angebote fallen in der Regel nicht darunter. Anders kann es aussehen, wenn Ihre Software zu einem Produkt gehört, das ohne sie nicht funktioniert: die App zum Türschloss, die Cloud hinter der Maschine, das Programm zum Installieren.</p><p>Für erfasste Produkte gelten Meldepflichten seit dem 11. September 2026, die übrigen Pflichten ab dem 11. Dezember 2027. Dazu gehört eine Stückliste der Software.</p><p>Ob Ihr Produkt erfasst ist, klärt eine Anwältin. Ob Sie Ihre Bestandteile kennen, klären wir. <span class="src">Stand Dezember 2026. Quellen: <a href="https://www.kirkland.com/publications/kirkland-alert/2026/09/the-eu-cyber-resilience-act">Kirkland</a>, <a href="https://www.dlapiper.com/en/insights/publications/2026/02/cyber-resilience-act-the-fine-line-between-saas-and-digital-products">DLA Piper</a>, <a href="https://www.mend.io/blog/eu-cyber-resilience-act-compliance-guide/">Mend.io</a></span></p></div></article>
+</div></div>
+</section>
+</main>
+<div class="band red cta" id="cta"><div class="in two"><h2>Zwanzig Minuten, dann wissen Sie, ob Sie uns brauchen.</h2><div class="s"><p class="lead">Sie zeigen die App, wir sagen, welche Prüfung passt und was sie kostet. Manchmal ist die Antwort: noch keine.</p><div class="row"><a class="btn" href="/anfrage/">Erstgespräch anfragen</a><a class="btn o" href="/beispielbericht/">Beispielbericht ansehen</a></div></div></div></div>
+<footer><div class="in"><div class="c"><ul><li><a href="/agenturen/">Für Agenturen</a></li><li><a href="/saas/">Für SaaS-Teams</a></li><li><a href="/pruefung/">Prüfung</a></li><li><a href="/preise/">Preise</a></li></ul><ul><li><a href="/beispielbericht/">Beispielbericht</a></li><li><a href="/selbsttest/">Selbsttest</a></li><li><a href="/wissen/">Wissen</a></li><li><a href="/unternehmen/">Unternehmen</a></li></ul><ul><li><a href="/umgang-mit-ihrem-code/">Umgang mit Ihrem Code</a></li><li><a href="/luecke-melden/">Lücke melden</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul><p>Redbleed prüft Software, die schneller entstanden ist, als jemand sie lesen konnte.</p></div>
+<svg class="wm" viewBox="0 0 1000 178" aria-hidden="true"><text x="-6" y="168" textLength="1010" lengthAdjust="spacingAndGlyphs" font-family="SG Wide,Arial Black,sans-serif" font-size="196" fill="#fff">Redbleed</text><path d="M392 -4 410 36 398 58 446 84 436 104 492 126 484 144 524 182M446 84 476 72 494 80M492 126 512 118" fill="none" stroke="#d6063f" stroke-width="4"/></svg></div></footer>
+
+<script src="/assets/app.js"></script>
+</body></html>

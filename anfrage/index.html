@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erstgespräch anfragen | Redbleed</title>
+<meta name="description" content="Zwanzig Minuten, kostenlos. Bis zu Ihrer Unterschrift testen wir nichts.">
+<link rel="canonical" href="https://www.redbleed.example/anfrage/">
+<link rel="alternate" hreflang="de" href="https://www.redbleed.example/anfrage/">
+<link rel="alternate" hreflang="en" href="https://www.redbleed.example/en/contact/">
+<link rel="alternate" hreflang="x-default" href="https://www.redbleed.example/en/contact/">
+<meta property="og:title" content="Erstgespräch anfragen | Redbleed">
+<meta property="og:description" content="Zwanzig Minuten, kostenlos. Bis zu Ihrer Unterschrift testen wir nichts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.redbleed.example/anfrage/">
+<meta property="og:image" content="https://www.redbleed.example/assets/og-de.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d6063f">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="sr" href="#inhalt">Zum Inhalt</a>
+<header><div class="in">
+<a class="logo" href="/" aria-label="Redbleed, Startseite">Redbleed<svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M68 -2 74 10 70 17 82 23 79 30 92 42" fill="none" stroke="#d6063f" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></a>
+<a class="lang m" data-lang="en" href="/en/contact/" lang="en" hreflang="en" aria-label="English">EN</a>
+<button id="mb" aria-expanded="false" aria-controls="nav">Menü</button>
+<nav id="nav" aria-label="Hauptmenü"><a href="/agenturen/">Für Agenturen</a><a href="/saas/">Für SaaS</a><a href="/pruefung/">Prüfung</a><a href="/preise/">Preise</a><a href="/beispielbericht/">Beispielbericht</a><a href="/selbsttest/">Selbsttest</a><a class="lang" data-lang="en" href="/en/contact/" lang="en" hreflang="en" aria-label="English">EN</a><a class="btn" href="/anfrage/">Erstgespräch</a></nav>
+</div></header>
+<main id="inhalt" tabindex="-1" style="outline:0">
+<section class="page" data-p="anfrage">
+<div class="band red" style="padding-bottom:48px"><div class="in two"><h1>Erzählen Sie von der App</h1><p class="lead" style="align-self:end">Was sie tut und was Ihnen Sorgen macht. Bitte noch keine Zugangsdaten, dafür gibt es später einen sicheren Weg.</p></div></div>
+<div class="band"><div class="in two a"><div class="s"><h2 style="font-size:clamp(26px,3vw,40px)">Was danach passiert</h2><p><b>Zwanzig Minuten Gespräch, kostenlos.</b> Benjamin Krieg meldet sich selbst. Sie zeigen, wir fragen.</p><p><b>Ein Angebot auf einer Seite</b> mit Umfang, Preis, Termin und Prüferlaubnis.</p><p><b>Bis zu Ihrer Unterschrift testen wir nichts.</b> Auch dann nicht, wenn wir beim Hinsehen schon etwas ahnen. Das sagen wir Ihnen dann.</p><p class="src">Läuft gerade ein Angriff? Dann brauchen Sie jetzt einen Notfalldienst und keine Prüfung. Nehmen Sie das System vom Netz, löschen Sie keine Protokolle und denken Sie bei Kundendaten an die 72-Stunden-Meldefrist der DSGVO.</p></div>
+<div><form class="fm" id="form" novalidate><fieldset><legend>Worum geht es?</legend><div class="chips"><label><input type="radio" name="art" id="r-app" value="App prüfen" checked><span>App prüfen</span></label><label><input type="radio" name="art" id="r-pilot" value="Pilotplatz"><span>Pilotplatz</span></label><label><input type="radio" name="art" id="r-agentur" value="Agenturpartnerschaft"><span>Agenturpartnerschaft</span></label></div></fieldset>
+<div><label for="f-name">Ihr Name</label><input type="text" id="f-name" autocomplete="name"><p class="err" id="e-name" hidden>Bitte tragen Sie Ihren Namen ein.</p></div>
+<div><label for="f-mail">E-Mail</label><input type="email" id="f-mail" autocomplete="email"><p class="err" id="e-mail" hidden>Diese Adresse ist unvollständig. Erwartet wird etwas wie name@firma.de.</p></div>
+<div><label for="f-url">Firma oder Adresse der App (optional)</label><input type="text" id="f-url" placeholder="app.beispiel.de"></div>
+<div><label for="f-anlass">Was ist der Anlass?</label><select id="f-anlass"><option>Wir gehen bald live</option><option>Ein Kunde verlangt Nachweise</option><option>Wir übergeben an einen Auftraggeber</option><option>Finanzierung oder Verkauf</option><option>Es ist etwas passiert</option><option>Kein bestimmter Anlass</option></select></div>
+<div><label for="f-tool">Womit gebaut?</label><select id="f-tool"><option>Weiß ich nicht genau</option><option>Lovable</option><option>Bolt</option><option>Replit</option><option>Cursor</option><option>v0</option><option>Claude Code</option><option>Von Hand entwickelt</option><option>Gemischt</option></select></div>
+<div><label for="f-text">Was tut die App, und bis wann brauchen Sie das Ergebnis?</label><textarea id="f-text" rows="6"></textarea><p class="err" id="e-text" hidden>Ein Satz genügt, damit wir vorbereitet anrufen.</p></div>
+<div class="hp" aria-hidden="true"><label for="f-web">Leer lassen</label><input type="text" id="f-web" tabindex="-1" autocomplete="off"></div>
+<div><label class="opt" style="display:flex;border:0;font-weight:500;padding:0"><input type="checkbox" id="f-ok"><span>Ich habe die <a href="/datenschutz/">Datenschutzhinweise</a> gelesen.</span></label><p class="err" id="e-ok" hidden>Bitte bestätigen Sie die Datenschutzhinweise.</p></div>
+<div><button class="btn" type="submit">Anfrage senden</button><p class="err" id="e-net" hidden></p></div></form>
+<div id="done" class="s" hidden tabindex="-1" style="outline:0"><h2 id="d-h" style="font-size:clamp(26px,3vw,40px)"></h2><p class="lead" id="d-t"></p><pre class="x" id="d-m" style="white-space:pre-wrap;border:2px solid var(--ink)"></pre><div class="row" id="d-b"><a class="btn" id="d-a">Im Mailprogramm öffnen</a><button class="btn o" id="d-c">Text kopieren</button><button class="btn o" id="d-r">Bearbeiten</button></div></div></div></div></div>
+</section>
+</main>
+<div class="band red cta" id="cta" hidden><div class="in two"><h2>Zwanzig Minuten, dann wissen Sie, ob Sie uns brauchen.</h2><div class="s"><p class="lead">Sie zeigen die App, wir sagen, welche Prüfung passt und was sie kostet. Manchmal ist die Antwort: noch keine.</p><div class="row"><a class="btn" href="/anfrage/">Erstgespräch anfragen</a><a class="btn o" href="/beispielbericht/">Beispielbericht ansehen</a></div></div></div></div>
+<footer><div class="in"><div class="c"><ul><li><a href="/agenturen/">Für Agenturen</a></li><li><a href="/saas/">Für SaaS-Teams</a></li><li><a href="/pruefung/">Prüfung</a></li><li><a href="/preise/">Preise</a></li></ul><ul><li><a href="/beispielbericht/">Beispielbericht</a></li><li><a href="/selbsttest/">Selbsttest</a></li><li><a href="/wissen/">Wissen</a></li><li><a href="/unternehmen/">Unternehmen</a></li></ul><ul><li><a href="/umgang-mit-ihrem-code/">Umgang mit Ihrem Code</a></li><li><a href="/luecke-melden/">Lücke melden</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul><p>Redbleed prüft Software, die schneller entstanden ist, als jemand sie lesen konnte.</p></div>
+<svg class="wm" viewBox="0 0 1000 178" aria-hidden="true"><text x="-6" y="168" textLength="1010" lengthAdjust="spacingAndGlyphs" font-family="SG Wide,Arial Black,sans-serif" font-size="196" fill="#fff">Redbleed</text><path d="M392 -4 410 36 398 58 446 84 436 104 492 126 484 144 524 182M446 84 476 72 494 80M492 126 512 118" fill="none" stroke="#d6063f" stroke-width="4"/></svg></div></footer>
+
+<script src="/assets/app.js"></script>
+</body></html>

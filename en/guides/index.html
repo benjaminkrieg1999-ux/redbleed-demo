@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guides: Supabase RLS, go-live checklist, CRA | Redbleed</title>
+<meta name="description" content="Check row level security, twelve things before go-live, review contracts and the Cyber Resilience Act.">
+<link rel="canonical" href="https://www.redbleed.example/en/guides/">
+<link rel="alternate" hreflang="de" href="https://www.redbleed.example/wissen/">
+<link rel="alternate" hreflang="en" href="https://www.redbleed.example/en/guides/">
+<link rel="alternate" hreflang="x-default" href="https://www.redbleed.example/en/guides/">
+<meta property="og:title" content="Guides: Supabase RLS, go-live checklist, CRA | Redbleed">
+<meta property="og:description" content="Check row level security, twelve things before go-live, review contracts and the Cyber Resilience Act.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.redbleed.example/en/guides/">
+<meta property="og:image" content="https://www.redbleed.example/assets/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d6063f">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="sr" href="#inhalt">Skip to content</a>
+<header><div class="in">
+<a class="logo" href="/en/" aria-label="Redbleed, home">Redbleed<svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M68 -2 74 10 70 17 82 23 79 30 92 42" fill="none" stroke="#d6063f" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></a>
+<a class="lang m" data-lang="de" href="/wissen/" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+<button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main menu"><a href="/en/agencies/">For agencies</a><a href="/en/saas/">For SaaS</a><a href="/en/what-we-test/">What we test</a><a href="/en/pricing/">Pricing</a><a href="/en/sample-report/">Sample report</a><a href="/en/self-test/">Self-test</a><a class="lang" data-lang="de" href="/wissen/" lang="de" hreflang="de" aria-label="Deutsch">DE</a><a class="btn" href="/en/contact/">Book a call</a></nav>
+</div></header>
+<main id="inhalt" tabindex="-1" style="outline:0">
+<section class="page" data-p="wissen">
+<div class="band red" style="padding-bottom:48px"><div class="in"><h1>Read, check, maybe not need us</h1></div></div>
+<div class="band"><div class="in">
+<article class="art"><h2>The public key isn’t your problem</h2><div class="s"><p>Many people panic when they find a Supabase key in their app’s source. If it says “anon” or “publishable”, that’s fine. It’s meant to be there. It’s the doorbell.</p><p>It gets dangerous when there’s no door behind the bell. That door is called Row Level Security: rules per table that decide who sees which row. Your own database will tell you if they’re missing:</p><pre>-- tables with no row security at all
+select tablename from pg_tables
+where schemaname = 'public' and not rowsecurity;
+
+-- rules that wave everyone through
+select tablename, policyname, cmd
+from pg_policies
+where qual = 'true' or with_check = 'true';</pre><p>If both queries return nothing, that’s a good sign but not an acquittal. A rule can exist and still be wrong. If one returns rows, go through each: the menu may be public, the customer list may not.</p></div></article>
+<article class="art"><h2>Twelve things to do before go-live</h2><ol>
+<li>Create a second test account and try to open the first one’s data.</li><li>Log out, then open a protected page by its address.</li><li>Change a number in the address by one.</li><li>Search the finished page’s source for “secret”, “service_role” and “sk_”.</li><li>Replace every key that was ever in the git history.</li><li>Make sure the server calculates the price itself.</li><li>Verify the signature of incoming payment notifications.</li><li>Grant admin rights in the database, never in the browser.</li><li>Rate-limit sign-in, password reset and AI requests.</li><li>Check file uploads for type, size and visibility.</li><li>Restore a backup. An untested backup is a wish.</li><li>Switch off old test environments.</li></ol></article>
+<article class="art"><h2>What a review contract must say</h2><div class="s"><p>Don’t let anyone near your system who doesn’t raise these points unprompted. Us included.</p><ul class="s"><li><b>What exactly is reviewed:</b> addresses, APIs, accounts, version. And what’s off limits.</li><li><b>Who permits it:</b> the operator, and the host if required.</li><li><b>When:</b> dates, and time slots for the live system.</li><li><b>How:</b> permitted methods and when to stop.</li><li><b>What happens to findings:</b> reporting channel, encryption, deletion date.</li><li><b>Who is liable:</b> limits and insurance.</li></ul></div></article>
+<article class="art"><h2>Cyber Resilience Act: does it cover your app?</h2><div class="s"><p>Pure SaaS generally falls outside it. That can change if your software belongs to a product that doesn’t work without it: the app for the door lock, the cloud behind the machine, the program people install.</p><p>For covered products, reporting duties have applied since 11 September 2026 and the remaining duties apply from 11 December 2027. A software bill of materials is among them.</p><p>Whether your product is covered is a question for a lawyer. Whether you know what’s in it is one for us. <span class="src">As of December 2026. Sources: <a href="https://www.kirkland.com/publications/kirkland-alert/2026/09/the-eu-cyber-resilience-act">Kirkland</a>, <a href="https://www.dlapiper.com/en/insights/publications/2026/02/cyber-resilience-act-the-fine-line-between-saas-and-digital-products">DLA Piper</a>, <a href="https://www.mend.io/blog/eu-cyber-resilience-act-compliance-guide/">Mend.io</a></span></p></div></article>
+</div></div>
+</section>
+</main>
+<div class="band red cta" id="cta"><div class="in two"><h2>Twenty minutes, and you’ll know whether you need us.</h2><div class="s"><p class="lead">You show us the app. We tell you which review fits and what it costs. Sometimes the answer is: none yet.</p><div class="row"><a class="btn" href="/en/contact/">Request a call</a><a class="btn o" href="/en/sample-report/">See the sample report</a></div></div></div></div>
+<footer><div class="in"><div class="c"><ul><li><a href="/en/agencies/">For agencies</a></li><li><a href="/en/saas/">For SaaS teams</a></li><li><a href="/en/what-we-test/">What we test</a></li><li><a href="/en/pricing/">Pricing</a></li></ul><ul><li><a href="/en/sample-report/">Sample report</a></li><li><a href="/en/self-test/">Self-test</a></li><li><a href="/en/guides/">Guides</a></li><li><a href="/en/company/">Company</a></li></ul><ul><li><a href="/en/trust/">How we treat your code</a></li><li><a href="/en/report-a-vulnerability/">Report a vulnerability</a></li><li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li></ul><p>Redbleed reviews software that was written faster than anyone could read it.</p></div>
+<svg class="wm" viewBox="0 0 1000 178" aria-hidden="true"><text x="-6" y="168" textLength="1010" lengthAdjust="spacingAndGlyphs" font-family="SG Wide,Arial Black,sans-serif" font-size="196" fill="#fff">Redbleed</text><path d="M392 -4 410 36 398 58 446 84 436 104 492 126 484 144 524 182M446 84 476 72 494 80M492 126 512 118" fill="none" stroke="#d6063f" stroke-width="4"/></svg></div></footer>
+
+<script src="/assets/app.js"></script>
+</body></html>

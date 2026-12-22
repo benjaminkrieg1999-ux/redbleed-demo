@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Was wir prüfen | Redbleed</title>
+<meta name="description" content="Datenbank, Login, Rechte, APIs, Schlüssel, Zahlungen, KI-Funktionen, Bibliotheken: zehn Bereiche, angelehnt an OWASP ASVS 5.0.">
+<link rel="canonical" href="https://www.redbleed.example/pruefung/">
+<link rel="alternate" hreflang="de" href="https://www.redbleed.example/pruefung/">
+<link rel="alternate" hreflang="en" href="https://www.redbleed.example/en/what-we-test/">
+<link rel="alternate" hreflang="x-default" href="https://www.redbleed.example/en/what-we-test/">
+<meta property="og:title" content="Was wir prüfen | Redbleed">
+<meta property="og:description" content="Datenbank, Login, Rechte, APIs, Schlüssel, Zahlungen, KI-Funktionen, Bibliotheken: zehn Bereiche, angelehnt an OWASP ASVS 5.0.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.redbleed.example/pruefung/">
+<meta property="og:image" content="https://www.redbleed.example/assets/og-de.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d6063f">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="sr" href="#inhalt">Zum Inhalt</a>
+<header><div class="in">
+<a class="logo" href="/" aria-label="Redbleed, Startseite">Redbleed<svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M68 -2 74 10 70 17 82 23 79 30 92 42" fill="none" stroke="#d6063f" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></a>
+<a class="lang m" data-lang="en" href="/en/what-we-test/" lang="en" hreflang="en" aria-label="English">EN</a>
+<button id="mb" aria-expanded="false" aria-controls="nav">Menü</button>
+<nav id="nav" aria-label="Hauptmenü"><a href="/agenturen/">Für Agenturen</a><a href="/saas/">Für SaaS</a><a aria-current="page" href="/pruefung/">Prüfung</a><a href="/preise/">Preise</a><a href="/beispielbericht/">Beispielbericht</a><a href="/selbsttest/">Selbsttest</a><a class="lang" data-lang="en" href="/en/what-we-test/" lang="en" hreflang="en" aria-label="English">EN</a><a class="btn" href="/anfrage/">Erstgespräch</a></nav>
+</div></header>
+<main id="inhalt" tabindex="-1" style="outline:0">
+<section class="page" data-p="pruefung">
+<div class="band red"><div class="in two"><h1>Zehn Türen. Wir rütteln an jeder, die zu Ihnen gehört.</h1><p class="lead" style="align-self:end">Eine App ohne Zahlungen braucht keine Prüfung der Zahlungen. Welche Türen dazugehören, steht vorher im Auftrag. Welche nicht, auch.</p></div></div>
+<div class="band"><ul class="in doors">
+<li><h3>Datenbank</h3><q>Bekomme ich ohne Login die ganze Kundentabelle?</q><p>Zugriffsregeln je Tabelle, Trennung zwischen Mandanten, Datei-Speicher.</p></li>
+<li><h3>Login und Konten</h3><q>Komme ich mit einem alten Link in ein fremdes Konto?</q><p>Passwort-Zurücksetzen, Sitzungen, Einladungen, Anmeldung über Google und Co.</p></li>
+<li><h3>Rechte</h3><q>Was passiert, wenn ich die Adresse der Admin-Seite einfach eintippe?</q><p>Jede vereinbarte Rolle gegen jede Funktion. Geprüft wird auf dem Server, dort, wo es zählt.</p></li>
+<li><h3>Schnittstellen</h3><q>Was antwortet die API, wenn ich aus der 41 eine 42 mache?</q><p>Fremde Datensätze, zu gesprächige Antworten, fehlende Mengenbegrenzung, ungeprüfte Eingaben.</p></li>
+<li><h3>Geheime Schlüssel</h3><q>Steht Ihr Stripe-Schlüssel im Quelltext der Seite?</q><p>Auslieferung an den Browser, Git-Verlauf, Rechte und Austausch der Schlüssel.</p></li>
+<li><h3>Zahlungen und Abläufe</h3><q>Kann ich den Preis auf einen Euro setzen und kaufen?</q><p>Preisbildung, Zahlungsmeldungen, Gutscheine, Zugriff nach Kündigung.</p></li>
+<li><h3>KI-Funktionen</h3><q>Verrät Ihr Chatbot mir die Daten vom Kunden davor?</q><p>Eingeschleuste Anweisungen, Datenabfluss, Rechte angebundener Werkzeuge. Im Advanced Assessment.</p></li>
+<li><h3>Fremde Bibliotheken</h3><q>Gibt es das Paket wirklich, das die KI da installiert hat?</q><p>Bekannte Schwachstellen, verwaiste und verwechselte Pakete, Update-Wege.</p></li>
+<li><h3>Lieferkette und Lizenzen</h3><q>Können Sie einem Großkunden sagen, was in Ihrer Software steckt?</q><p>Stückliste der Software (SBOM) und Lizenzübersicht. Ab dem Security Audit.</p></li>
+<li><h3>Server und Cloud</h3><q>Ist die Testumgebung von letztem Jahr noch online?</q><p>Offene Speicher, vergessene Instanzen, Zugriffsrechte. Im vereinbarten Umfang des Advanced Assessments.</p></li></ul></div>
+<div class="band deep"><div class="in"><h2>Erst die Unterschrift, dann die Klinke</h2><ol class="steps"><li><h3>Umfang</h3><p>App, Version, Rollen, Testumgebung. Und die Frage: Was wäre der schlimmste Montagmorgen?</p></li><li><h3>Erlaubnis</h3><p>Schriftlich, vom Berechtigten: Grenzen, Ausschlüsse, Abbruchregel, Notfallkontakt.</p></li><li><h3>Zugänge</h3><p>So wenig wie nötig, zeitlich begrenzt, mit erfundenen Testdaten.</p></li><li><h3>Prüfung</h3><p>Werkzeuge zuerst, dann Handarbeit. Was ein Werkzeug meldet, gilt erst, wenn ein Mensch es nachgestellt hat.</p></li><li><h3>Bericht</h3><p>Kritisches melden wir sofort und vertraulich. Der Rest kommt gesammelt, mit einem Gespräch dazu.</p></li><li><h3>Reparatur und Nachprüfung</h3><p>Durch Ihr Team oder uns. Danach versuchen wir jeden bestätigten Befund noch einmal.</p></li></ol></div></div>
+<div class="band"><div class="in two a"><h2>Woran wir uns halten</h2><div class="s"><p class="lead">Grundlage sind zwei öffentliche Standards, die jeder nachlesen kann: der <a href="https://owasp.org/www-project-application-security-verification-standard/">OWASP ASVS 5.0</a> für die Frage, was geprüft wird, und der <a href="https://owasp.org/www-project-web-security-testing-guide/">OWASP Web Security Testing Guide</a> für das Wie.</p><p>Jeder geprüfte Punkt im Bericht verweist auf seine Anforderung. So kann auch ein fremder Prüfer unsere Arbeit nachvollziehen, ohne uns zu fragen.</p></div></div></div>
+<div class="band wash"><div class="in two a"><h2>Was Sie von uns nie bekommen</h2><ul class="s lead"><li><b>Ungefragte Tests.</b> Wer fremde Systeme ohne Auftrag angreift, kann sich strafbar machen. Auch dann, wenn er es gut meint und danach eine Rechnung schickt.</li><li><b>Alarm als Verkaufsmasche.</b> Kein „Wir haben Ihre Website gehackt“, keine Drohung mit Veröffentlichung.</li><li><b>Unbestätigte Befunde.</b> Vierzig Seiten Scanner-Ausgabe sind kein Bericht.</li><li><b>Eine Prozentzahl für Sicherheit.</b> „94 % sicher“ klingt gut und bedeutet nichts. Sie bekommen geprüfte Punkte, die man zählen kann.</li></ul></div></div>
+</section>
+</main>
+<div class="band red cta" id="cta"><div class="in two"><h2>Zwanzig Minuten, dann wissen Sie, ob Sie uns brauchen.</h2><div class="s"><p class="lead">Sie zeigen die App, wir sagen, welche Prüfung passt und was sie kostet. Manchmal ist die Antwort: noch keine.</p><div class="row"><a class="btn" href="/anfrage/">Erstgespräch anfragen</a><a class="btn o" href="/beispielbericht/">Beispielbericht ansehen</a></div></div></div></div>
+<footer><div class="in"><div class="c"><ul><li><a href="/agenturen/">Für Agenturen</a></li><li><a href="/saas/">Für SaaS-Teams</a></li><li><a href="/pruefung/">Prüfung</a></li><li><a href="/preise/">Preise</a></li></ul><ul><li><a href="/beispielbericht/">Beispielbericht</a></li><li><a href="/selbsttest/">Selbsttest</a></li><li><a href="/wissen/">Wissen</a></li><li><a href="/unternehmen/">Unternehmen</a></li></ul><ul><li><a href="/umgang-mit-ihrem-code/">Umgang mit Ihrem Code</a></li><li><a href="/luecke-melden/">Lücke melden</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul><p>Redbleed prüft Software, die schneller entstanden ist, als jemand sie lesen konnte.</p></div>
+<svg class="wm" viewBox="0 0 1000 178" aria-hidden="true"><text x="-6" y="168" textLength="1010" lengthAdjust="spacingAndGlyphs" font-family="SG Wide,Arial Black,sans-serif" font-size="196" fill="#fff">Redbleed</text><path d="M392 -4 410 36 398 58 446 84 436 104 492 126 484 144 524 182M446 84 476 72 494 80M492 126 512 118" fill="none" stroke="#d6063f" stroke-width="4"/></svg></div></footer>
+
+<script src="/assets/app.js"></script>
+</body></html>

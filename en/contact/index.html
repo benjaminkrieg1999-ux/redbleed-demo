@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request a call | Redbleed</title>
+<meta name="description" content="Twenty minutes, free of charge. Until you sign, we test nothing.">
+<link rel="canonical" href="https://www.redbleed.example/en/contact/">
+<link rel="alternate" hreflang="de" href="https://www.redbleed.example/anfrage/">
+<link rel="alternate" hreflang="en" href="https://www.redbleed.example/en/contact/">
+<link rel="alternate" hreflang="x-default" href="https://www.redbleed.example/en/contact/">
+<meta property="og:title" content="Request a call | Redbleed">
+<meta property="og:description" content="Twenty minutes, free of charge. Until you sign, we test nothing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.redbleed.example/en/contact/">
+<meta property="og:image" content="https://www.redbleed.example/assets/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d6063f">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="sr" href="#inhalt">Skip to content</a>
+<header><div class="in">
+<a class="logo" href="/en/" aria-label="Redbleed, home">Redbleed<svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M68 -2 74 10 70 17 82 23 79 30 92 42" fill="none" stroke="#d6063f" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></a>
+<a class="lang m" data-lang="de" href="/anfrage/" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+<button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main menu"><a href="/en/agencies/">For agencies</a><a href="/en/saas/">For SaaS</a><a href="/en/what-we-test/">What we test</a><a href="/en/pricing/">Pricing</a><a href="/en/sample-report/">Sample report</a><a href="/en/self-test/">Self-test</a><a class="lang" data-lang="de" href="/anfrage/" lang="de" hreflang="de" aria-label="Deutsch">DE</a><a class="btn" href="/en/contact/">Book a call</a></nav>
+</div></header>
+<main id="inhalt" tabindex="-1" style="outline:0">
+<section class="page" data-p="anfrage">
+<div class="band red" style="padding-bottom:48px"><div class="in two"><h1>Tell us about the app</h1><p class="lead" style="align-self:end">What it does and what worries you. No credentials yet, please. There’s a secure way for those later.</p></div></div>
+<div class="band"><div class="in two a"><div class="s"><h2 style="font-size:clamp(26px,3vw,40px)">What happens next</h2><p><b>A twenty-minute call, free of charge.</b> Benjamin Krieg gets in touch personally. You show, we ask.</p><p><b>A one-page offer</b> with scope, price, date and testing authorisation.</p><p><b>Until you sign, we test nothing.</b> Not even if we already suspect something. In that case we’ll tell you.</p><p class="src">Under attack right now? Then you need an incident response service, not a review. Take the system offline, don’t delete any logs, and if customer data is involved, remember the GDPR’s 72-hour notification deadline.</p></div>
+<div><form class="fm" id="form" novalidate><fieldset><legend>What is this about?</legend><div class="chips"><label><input type="radio" name="art" id="r-app" value="App review" checked><span>App review</span></label><label><input type="radio" name="art" id="r-pilot" value="Pilot place"><span>Pilot place</span></label><label><input type="radio" name="art" id="r-agentur" value="Agency partnership"><span>Agency partnership</span></label></div></fieldset>
+<div><label for="f-name">Your name</label><input type="text" id="f-name" autocomplete="name"><p class="err" id="e-name" hidden>Please enter your name.</p></div>
+<div><label for="f-mail">Email</label><input type="email" id="f-mail" autocomplete="email"><p class="err" id="e-mail" hidden>This address is incomplete. It should look like name@company.com.</p></div>
+<div><label for="f-url">Company or app address (optional)</label><input type="text" id="f-url" placeholder="app.example.com"></div>
+<div><label for="f-anlass">What prompted this?</label><select id="f-anlass"><option>We’re going live soon</option><option>A customer wants evidence</option><option>We’re handing over to a client</option><option>Funding or exit</option><option>Something happened</option><option>No particular reason</option></select></div>
+<div><label for="f-tool">Built with?</label><select id="f-tool"><option>Not sure</option><option>Lovable</option><option>Bolt</option><option>Replit</option><option>Cursor</option><option>v0</option><option>Claude Code</option><option>Hand-coded</option><option>A mix</option></select></div>
+<div><label for="f-text">What does the app do, and when do you need the result?</label><textarea id="f-text" rows="6"></textarea><p class="err" id="e-text" hidden>One sentence is enough for us to call prepared.</p></div>
+<div class="hp" aria-hidden="true"><label for="f-web">Leave empty</label><input type="text" id="f-web" tabindex="-1" autocomplete="off"></div>
+<div><label class="opt" style="display:flex;border:0;font-weight:500;padding:0"><input type="checkbox" id="f-ok"><span>I have read the <a href="/en/privacy/">privacy notice</a>.</span></label><p class="err" id="e-ok" hidden>Please confirm the privacy notice.</p></div>
+<div><button class="btn" type="submit">Send request</button><p class="err" id="e-net" hidden></p></div></form>
+<div id="done" class="s" hidden tabindex="-1" style="outline:0"><h2 id="d-h" style="font-size:clamp(26px,3vw,40px)"></h2><p class="lead" id="d-t"></p><pre class="x" id="d-m" style="white-space:pre-wrap;border:2px solid var(--ink)"></pre><div class="row" id="d-b"><a class="btn" id="d-a">Open in mail app</a><button class="btn o" id="d-c">Copy text</button><button class="btn o" id="d-r">Edit</button></div></div></div></div></div>
+</section>
+</main>
+<div class="band red cta" id="cta" hidden><div class="in two"><h2>Twenty minutes, and you’ll know whether you need us.</h2><div class="s"><p class="lead">You show us the app. We tell you which review fits and what it costs. Sometimes the answer is: none yet.</p><div class="row"><a class="btn" href="/en/contact/">Request a call</a><a class="btn o" href="/en/sample-report/">See the sample report</a></div></div></div></div>
+<footer><div class="in"><div class="c"><ul><li><a href="/en/agencies/">For agencies</a></li><li><a href="/en/saas/">For SaaS teams</a></li><li><a href="/en/what-we-test/">What we test</a></li><li><a href="/en/pricing/">Pricing</a></li></ul><ul><li><a href="/en/sample-report/">Sample report</a></li><li><a href="/en/self-test/">Self-test</a></li><li><a href="/en/guides/">Guides</a></li><li><a href="/en/company/">Company</a></li></ul><ul><li><a href="/en/trust/">How we treat your code</a></li><li><a href="/en/report-a-vulnerability/">Report a vulnerability</a></li><li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li></ul><p>Redbleed reviews software that was written faster than anyone could read it.</p></div>
+<svg class="wm" viewBox="0 0 1000 178" aria-hidden="true"><text x="-6" y="168" textLength="1010" lengthAdjust="spacingAndGlyphs" font-family="SG Wide,Arial Black,sans-serif" font-size="196" fill="#fff">Redbleed</text><path d="M392 -4 410 36 398 58 446 84 436 104 492 126 484 144 524 182M446 84 476 72 494 80M492 126 512 118" fill="none" stroke="#d6063f" stroke-width="4"/></svg></div></footer>
+
+<script src="/assets/app.js"></script>
+</body></html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What we test | Redbleed</title>
+<meta name="description" content="Database, login, permissions, APIs, keys, payments, AI features, libraries: ten areas guided by OWASP ASVS 5.0.">
+<link rel="canonical" href="https://www.redbleed.example/en/what-we-test/">
+<link rel="alternate" hreflang="de" href="https://www.redbleed.example/pruefung/">
+<link rel="alternate" hreflang="en" href="https://www.redbleed.example/en/what-we-test/">
+<link rel="alternate" hreflang="x-default" href="https://www.redbleed.example/en/what-we-test/">
+<meta property="og:title" content="What we test | Redbleed">
+<meta property="og:description" content="Database, login, permissions, APIs, keys, payments, AI features, libraries: ten areas guided by OWASP ASVS 5.0.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.redbleed.example/en/what-we-test/">
+<meta property="og:image" content="https://www.redbleed.example/assets/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d6063f">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="sr" href="#inhalt">Skip to content</a>
+<header><div class="in">
+<a class="logo" href="/en/" aria-label="Redbleed, home">Redbleed<svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M68 -2 74 10 70 17 82 23 79 30 92 42" fill="none" stroke="#d6063f" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></a>
+<a class="lang m" data-lang="de" href="/pruefung/" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+<button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main menu"><a href="/en/agencies/">For agencies</a><a href="/en/saas/">For SaaS</a><a aria-current="page" href="/en/what-we-test/">What we test</a><a href="/en/pricing/">Pricing</a><a href="/en/sample-report/">Sample report</a><a href="/en/self-test/">Self-test</a><a class="lang" data-lang="de" href="/pruefung/" lang="de" hreflang="de" aria-label="Deutsch">DE</a><a class="btn" href="/en/contact/">Book a call</a></nav>
+</div></header>
+<main id="inhalt" tabindex="-1" style="outline:0">
+<section class="page" data-p="pruefung">
+<div class="band red"><div class="in two"><h1>Ten doors. We rattle every one that’s yours.</h1><p class="lead" style="align-self:end">An app without payments needs no payment review. The contract states which doors are included. And which aren’t.</p></div></div>
+<div class="band"><ul class="in doors">
+<li><h3>Database</h3><q>Can I get the whole customer table without logging in?</q><p>Access rules per table, tenant separation, file storage.</p></li>
+<li><h3>Login and accounts</h3><q>Does an old link get me into someone else’s account?</q><p>Password reset, sessions, invitations, sign-in with Google and the like.</p></li>
+<li><h3>Permissions</h3><q>What happens if I simply type the admin page’s address?</q><p>Every agreed role against every function. Checked on the server, where it counts.</p></li>
+<li><h3>APIs</h3><q>What does the API say when I change 41 to 42?</q><p>Other people’s records, overly chatty responses, missing rate limits, unchecked input.</p></li>
+<li><h3>Secret keys</h3><q>Is your Stripe key in the page source?</q><p>What ships to the browser, git history, key permissions and rotation.</p></li>
+<li><h3>Payments and workflows</h3><q>Can I set the price to one euro and buy?</q><p>Pricing logic, payment notifications, vouchers, access after cancellation.</p></li>
+<li><h3>AI features</h3><q>Will your chatbot tell me about the previous customer?</q><p>Injected instructions, data leakage, permissions of connected tools. Part of the Advanced Assessment.</p></li>
+<li><h3>Third-party libraries</h3><q>Does the package your AI installed really exist?</q><p>Known vulnerabilities, abandoned and look-alike packages, upgrade paths.</p></li>
+<li><h3>Supply chain and licences</h3><q>Could you tell an enterprise customer what’s inside your software?</q><p>Software bill of materials (SBOM) and licence overview. From the Security Audit up.</p></li>
+<li><h3>Servers and cloud</h3><q>Is last year’s test environment still online?</q><p>Open storage, forgotten instances, access rights. Within the agreed scope of the Advanced Assessment.</p></li></ul></div>
+<div class="band deep"><div class="in"><h2>First the signature, then the door handle</h2><ol class="steps"><li><h3>Scope</h3><p>App, version, roles, staging. And one question: what would the worst Monday morning look like?</p></li><li><h3>Permission</h3><p>In writing, from whoever is entitled: limits, exclusions, stop rule, emergency contact.</p></li><li><h3>Access</h3><p>As little as needed, time-limited, with made-up test data.</p></li><li><h3>Review</h3><p>Tools first, then hands. Whatever a tool reports only counts once a human has reproduced it.</p></li><li><h3>Report</h3><p>Critical issues are reported at once, in confidence. The rest comes in one report, with a call to go through it.</p></li><li><h3>Repair and retest</h3><p>By your team or ours. Then we try every confirmed finding again.</p></li></ol></div></div>
+<div class="band"><div class="in two a"><h2>What we go by</h2><div class="s"><p class="lead">We build on two public standards anyone can look up: the <a href="https://owasp.org/www-project-application-security-verification-standard/">OWASP ASVS 5.0</a> for what gets checked and the <a href="https://owasp.org/www-project-web-security-testing-guide/">OWASP Web Security Testing Guide</a> for how.</p><p>Every item in the report points to its requirement. Another reviewer can retrace our work without asking us.</p></div></div></div>
+<div class="band wash"><div class="in two a"><h2>What you’ll never get from us</h2><ul class="s lead"><li><b>Uninvited tests.</b> Attacking systems without permission can be a crime. Even if you mean well and send an invoice afterwards.</li><li><b>Fear as a sales tactic.</b> No “we hacked your website”, no threats to go public.</li><li><b>Unconfirmed findings.</b> Forty pages of scanner output isn’t a report.</li><li><b>A percentage for security.</b> “94% secure” sounds good and means nothing. You get checked items you can count.</li></ul></div></div>
+</section>
+</main>
+<div class="band red cta" id="cta"><div class="in two"><h2>Twenty minutes, and you’ll know whether you need us.</h2><div class="s"><p class="lead">You show us the app. We tell you which review fits and what it costs. Sometimes the answer is: none yet.</p><div class="row"><a class="btn" href="/en/contact/">Request a call</a><a class="btn o" href="/en/sample-report/">See the sample report</a></div></div></div></div>
+<footer><div class="in"><div class="c"><ul><li><a href="/en/agencies/">For agencies</a></li><li><a href="/en/saas/">For SaaS teams</a></li><li><a href="/en/what-we-test/">What we test</a></li><li><a href="/en/pricing/">Pricing</a></li></ul><ul><li><a href="/en/sample-report/">Sample report</a></li><li><a href="/en/self-test/">Self-test</a></li><li><a href="/en/guides/">Guides</a></li><li><a href="/en/company/">Company</a></li></ul><ul><li><a href="/en/trust/">How we treat your code</a></li><li><a href="/en/report-a-vulnerability/">Report a vulnerability</a></li><li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li></ul><p>Redbleed reviews software that was written faster than anyone could read it.</p></div>
+<svg class="wm" viewBox="0 0 1000 178" aria-hidden="true"><text x="-6" y="168" textLength="1010" lengthAdjust="spacingAndGlyphs" font-family="SG Wide,Arial Black,sans-serif" font-size="196" fill="#fff">Redbleed</text><path d="M392 -4 410 36 398 58 446 84 436 104 492 126 484 144 524 182M446 84 476 72 494 80M492 126 512 118" fill="none" stroke="#d6063f" stroke-width="4"/></svg></div></footer>
+
+<script src="/assets/app.js"></script>
+</body></html>
